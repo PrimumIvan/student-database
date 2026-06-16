@@ -1,0 +1,35 @@
+
+    <meta charset="UTF-8">
+    <title>Задание №3*</title>
+    <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+<a href="task_main.html">Вернуться к списку заданий</a>
+<p class="red">Это красный текст</p>>Это красный текст</p>
+<p class="green" style="color:red">Это зелёный текст</p>
+<p class="italic">Этот текст написан курсивом</p>
+<p class="bold">Это <b>полужирный</b> текст</p>
+<ul>
+    .red {
+    color: red;
+  }
+
+.green {
+    color: green;
+}
+
+.blue {
+    color: blue;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: bold;
+}
+    </ol>
+  </li>
+</ul>
+</body>
